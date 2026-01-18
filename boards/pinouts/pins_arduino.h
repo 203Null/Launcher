@@ -40,6 +40,8 @@
 #include "lilygo-t-dongle-s3-tft.h"
 #elif defined(ARDUINO_203SYSTEMS_NODE)
 #include "203systems-node.h"
+#elif defined(_203_SYSTEMS_COMPUTECARD)
+#include "203systems-computecard.h"
 #elif T_DISPLAY_S3_PRO
 #include "lilygo-t-display-s3-pro.h"
 #elif SMOOCHIEE_BOARD
