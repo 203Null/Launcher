@@ -38,6 +38,8 @@
 #include "lilygo-t-display-s3-touch.h"
 #elif T_DONGLE_S3
 #include "lilygo-t-dongle-s3-tft.h"
+#elif defined(ARDUINO_203SYSTEMS_NODE)
+#include "203systems-node.h"
 #elif T_DISPLAY_S3_PRO
 #include "lilygo-t-display-s3-pro.h"
 #elif SMOOCHIEE_BOARD

@@ -186,7 +186,8 @@ void settings_menu() {
     if (dev_mode) options.push_back({"Boot Animation", [=]() { initDisplayLoop(); }});
     if (dev_mode) options.push_back({"Deactivate Dev", [=]() { dev_mode = false; }});
     options.push_back({"Restart", [=]() { FREE_TFT ESP.restart(); }});
-#if defined(STICK_C_PLUS2) || defined(T_EMBED) || defined(STICK_C_PLUS) || defined(T_LORA_PAGER)
+#if defined(STICK_C_PLUS2) || defined(T_EMBED) || defined(STICK_C_PLUS) || defined(T_LORA_PAGER) ||          \
+    defined(_203_SYSTEMS_NODE)
     options.push_back({"Turn-off", [=]() { powerOff(); }});
 #endif
 
