@@ -178,6 +178,7 @@ void initDisplay(bool doAll) {
     _x = tft->getCursorX();
     _y = tft->getCursorY();
 
+    name = "";
     while (tft->getCursorY() < (tftHeight - (LH + 4))) {
         cor = random(0, 11);
         tft->setTextSize(FP);
@@ -226,9 +227,9 @@ void initDisplay(bool doAll) {
     tft->setTextSize(FG);
     tft->setTextColor(FGCOLOR);
 #if TFT_HEIGHT > 200
-    tft->drawCentreString("Launcher", tftWidth / 2, tftHeight / 2 - 10, 1);
+    tft->drawCentreString("203 Systems", tftWidth / 2, tftHeight / 2 - 10, 1);
 #else
-    tft->drawCentreString("Launcher", tftWidth / 2, tftHeight / 2 - 10, 1);
+    tft->drawCentreString("203 Systems", tftWidth / 2, tftHeight / 2 - 10, 1);
 #endif
     tft->setTextSize(FG);
     tft->setTextColor(FGCOLOR);
